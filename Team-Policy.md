@@ -3,4 +3,6 @@
 | --- | --- |
 | main | |
 | dev | |
-| feature/example-feature | |
+| feature/ | |
+| test/ | |
+| fix/ | |
