@@ -6,3 +6,4 @@
 | feature/ | |
 | test/ | |
 | fix/ | |
+| other/ | |
